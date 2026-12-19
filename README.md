@@ -168,5 +168,3 @@ Pattern inspiration: mickasmt/next-saas-stripe-starter and nextjs/saas-starter (
 ## License
 
 MIT © 2026 Muhammad Ammar Amjad. See [LICENSE](LICENSE).
-
-Pattern inspiration: mickasmt/next-saas-stripe-starter and nextjs/saas-starter (both MIT). Original code; no source copied.
